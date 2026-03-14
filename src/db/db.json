@@ -1,0 +1,37 @@
+[
+  {
+    "id": "3d60b0db-8ced-4dae-9d18-cd95c6e27096",
+    "name": "Andrew Armstrong",
+    "phone": "337.320.8364 x86587",
+    "email": "Raina2@gmail.com",
+    "job": "Senior Marketing Technician"
+  },
+  {
+    "id": "b6f35218-e9ac-4311-aa79-3725eccc4fdb",
+    "name": "Reginald Casper",
+    "phone": "528-720-8669 x3586",
+    "email": "Kathleen_Strosin94@gmail.com",
+    "job": "Lead Configuration Director"
+  },
+  {
+    "id": "041c6295-2d93-4204-a2d1-fc49cfc7fa7f",
+    "name": "Francisco Gulgowski",
+    "phone": "464-863-3699 x3609",
+    "email": "Emma_Crona94@hotmail.com",
+    "job": "Forward Interactions Facilitator"
+  },
+  {
+    "id": "628e649b-6c28-4b1b-84e7-79575fd053e5",
+    "name": "Ms. Gail Kuhn",
+    "phone": "902.646.7450",
+    "email": "Annette_OReilly@yahoo.com",
+    "job": "Global Operations Strategist"
+  },
+  {
+    "id": "8dd80b02-c37d-482f-84b5-59756b65884f",
+    "name": "Nelle Hegmann",
+    "phone": "1-780-522-5460",
+    "email": "Winifred32@hotmail.com",
+    "job": "Central Interactions Producer"
+  }
+]
